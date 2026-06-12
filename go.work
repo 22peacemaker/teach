@@ -1,1 +1,10 @@
-go 1.25.4
+go 1.26.4
+
+use (
+	./teach-ai
+	./teach-agent
+	./teach-core
+	./teach-desktop
+	./teach-server
+	./teach-shared
+)

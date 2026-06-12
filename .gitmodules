@@ -1,0 +1,4 @@
+[submodule "teach-ai/bindings/llama-go"]
+	path = teach-ai/bindings/llama-go
+	url = https://github.com/22peacemaker/llama-go.git
+	branch = macos-static-linkage
